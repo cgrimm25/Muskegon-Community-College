@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Recommendation Demo - Assignment</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Include jQuery library from a CDN -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body class="img-body">
+    <div class="container">
+        <h1>☕ Coffee Recommendation Demo</h1>
+        <p class="description">
+            Fetch random coffee data using modern JavaScript (Fetch API) and jQuery.
+        </p>
+        
+        <div class="button-group">
+            <button id="nativeButton" class="demo-button">Native JavaScript (Fetch API)</button>
+            <button id="jqueryButton" class="demo-button">jQuery ($.ajax)</button>
+        </div>
+
+        <!-- New Area for Status Messages -->
+        <div id="statusMessage" class="message-box hidden"></div>
+        
+        <div id="resultCard" class="card hidden">
+            <h2 class="card-header">✨ Your Recommendation:</h2>
+            
+            <div class="image-container">
+                <img id="coffeeImage" src="" alt="Random coffee cup visualization" class="coffee-image">
+            </div>
+
+            <div class="content-section">
+                <h3 class="label">Coffee: <span id="coffeeName">N/A</span></h3>
+                <p><strong class="label">Brew Method:</strong> <span id="brewMethod">N/A</span></p>
+                <p><strong class="label">Flavor Notes:</strong> <span id="notes">N/A</span></p>
+                <p class="tip">💡 Tip: <span id="tip">N/A</span></p>
+            </div>
+        </div>
+        
+        <!-- Loading Spinner Placeholder -->
+        <div id="loadingSpinner" class="spinner hidden"></div>
+    </div>
+
+    <!-- Link the custom JavaScript file -->
+    <script src="starter.js"></script>
+</body >
+</html>
