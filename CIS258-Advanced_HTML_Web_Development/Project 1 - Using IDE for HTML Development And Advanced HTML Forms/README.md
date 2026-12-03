@@ -52,8 +52,8 @@ The following instructional videos were utilized to set up Visual Studio Code, i
 
 ## Live Deployment & Validation Links
 
-* **Live Student Server URL**: [http://157.245.246.41:8014/index.html](http://157.245.246.41:8014/index.html)
-* **W3C Markup Validation Service**: [https://validator.w3.org/](https://validator.w3.org/)
+* [Live Student Server URL](http://157.245.246.41:8014/index.html)
+* [W3C Markup Validation Service](https://validator.w3.org/)
 
 ---
 
@@ -73,4 +73,4 @@ The project fulfills the Project #1 workflow requirements across four core stage
 ## Getting Started
 
 1. Clone or download this repository to your local machine.
-2. Open `index.html` locally in any modern web browser, or visit the live deployment at [http://157.245.246.41:8014/index.html](http://157.245.246.41:8014/index.html).
+2. Open `index.html` locally in any modern web browser, or visit the live deployment at <http://157.245.246.41:8014/index.html>.
