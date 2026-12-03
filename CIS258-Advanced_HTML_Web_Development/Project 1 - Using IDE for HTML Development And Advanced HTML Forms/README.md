@@ -1,17 +1,52 @@
-# Project #1 - Using IDE for HTML Development and Advanced HTML Forms
+# Project 1: Homework Home Page
+# Using IDE for HTML Development and Advanced HTML Forms
 
 ## Overview
+
 This assignment establishes the foundational web development workflow in Visual Studio Code and deploys an initial coursework home page (`index.html`) to the remote student web server. Converted from the baseline instructor template, the document implements standard HTML5 boilerplate structure, customized metadata headers, W3C-validated markup, and live remote server publishing.
+
+---
+
+## Live Preview
+
+![Chris Grimm's Homework Home Page](Images/preview.png)
+
+---
+
+## Project Structure
+
+```text
+Project 1 - Using IDE for HTML Development and Advanced HTML Forms/
+├── Documents/
+│   └── Project #1 Instructions.pdf
+├── Images/
+│   └── preview.png
+├── index.html
+└── README.md
+```
 
 ---
 
 ## File Directory
 
-### Web Source Objects
+### Web Source Files
 * **`index.html`**: The root coursework home page providing HTML5 document structure, assignment documentation metadata, and initial landing page content.
 
-### Documentation & Reference Materials (`Docs/`)
-* **`Project #1 Instructions.pdf`**: Official assignment specifications, starter template code, W3C validation requirements, and submission criteria.
+### Documentation & Visual Assets (`Documents/` & `Images/`)
+* **`Documents/Project #1 Instructions.pdf`**: Official assignment specifications, starter template code, W3C validation requirements, and submission criteria.
+* **`Images/preview.png`**: Browser screenshot of the deployed `index.html` page on the student server.
+
+---
+
+## Resources & Reference Materials
+
+The following instructional videos were utilized to set up Visual Studio Code, import course files, configure Live Preview, and connect to the remote student server via SFTP:
+
+**VS Code Setup & Deployment:**
+* [Downloading and Installing VS Code For HTML CIS Courses](https://www.youtube.com/watch?v=B9j6AnTvPv8)
+* [Importing Data Files Into VS Code for HTML Class](https://www.youtube.com/watch?v=UYvUCuxm8aQ)
+* [Using Browser Connections and Live Preview Panes To Preview Your Work in VS Code](https://www.youtube.com/watch?v=pNzzPoNUnhs)
+* [Connecting VS Code to Remote Server](https://www.youtube.com/watch?v=wL9NCLYHp-c)
 
 ---
 
@@ -22,7 +57,7 @@ This assignment establishes the foundational web development workflow in Visual 
 
 ---
 
-## Technical Summary & Implementation Details
+## Technical Summary & Requirements Implementation
 
 The project fulfills the Project #1 workflow requirements across four core stages:
 
