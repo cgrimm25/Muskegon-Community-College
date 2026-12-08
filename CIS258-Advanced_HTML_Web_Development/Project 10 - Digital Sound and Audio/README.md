@@ -9,7 +9,11 @@ This assignment builds upon the textbook's *World's Ugliest Video Player* (Chapt
 
 ## Live Preview
 
-![Customized HTML5 Video Player](Images/preview.png)
+### Updated Homework Home Page (`index.html`)
+![Chris Grimm's Homework Home Page](Images/preview1.png)
+
+### Customized HTML5 Video Player (`UglyPlayer.html`)
+![Customized HTML5 Video Player](Images/preview2.png)
 
 ---
 
@@ -20,7 +24,8 @@ Project 10 - Digital Sound and Audio/
 ├── Documents/
 │   └── Project #10 Instructions.pdf
 ├── Images/
-│   └── preview.png
+│   ├── preview1.png
+│   └── preview2.png
 ├── Videos/
 │   ├── butterfly.mp4
 │   └── butterfly.webm
@@ -48,7 +53,8 @@ Project 10 - Digital Sound and Audio/
 
 ### Documentation & Visual Assets (`Documents/` & `Images/`)
 * **`Documents/Project #10 Instructions.pdf`**: Official assignment requirements specifying the starting point, player customization rules, five distinct alterations, consistent headers, and navigation links.
-* **`Images/preview.png`**: Browser screenshot of the deployed `UglyPlayer.html` customized video player.
+* **`Images/preview1.png`**: Browser screenshot of the updated `index.html` coursework portal with the Project #10 link.
+* **`Images/preview2.png`**: Browser screenshot of the deployed `UglyPlayer.html` customized video player.
 
 ---
 
