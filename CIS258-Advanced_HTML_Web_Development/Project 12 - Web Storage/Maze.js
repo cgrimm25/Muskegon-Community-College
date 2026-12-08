@@ -45,7 +45,7 @@ window.onload = function () {
   }
 
   // Draw the maze background.
-  drawMaze("Img/maze.png", x, y);
+  drawMaze("Images/maze.png", x, y);
 
   // When the user presses a key, run the processKey() function.
   window.onkeydown = processKey;
@@ -192,5 +192,5 @@ function drawFrame() {
 }
 
 function resetPosition() {
-  drawMaze("Img/maze.png", 268, 5);
+  drawMaze("Images/maze.png", 268, 5);
 }
