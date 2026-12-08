@@ -4,7 +4,7 @@
 // Semester:    Fall 2026
 // Course:      CIS-258-F02X Advanced HTML Web Development
 // Instructor:  Christopher VanOosterhout
-// Project:     Project #2 - Using IDE for HTML Development and Advanced HTML Forms
+// Project:     Project #2 - Library Volunteer Application Form
 // File Name:   modernizr-latest.js
 // Live URL:    http://157.245.246.41:8014/Chapter04/modernizr-latest.js
 // Author:      Chris Grimm (Library by Faruk Ates, Paul Irish, Alex Sexton)
