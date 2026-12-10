@@ -1,22 +1,22 @@
-/**
- * //==================================================================================
- * // Institution: Muskegon Community College
- * // Semester:    Fall 2026
- * // Course:      CIS-228-F01X JavaScript
- * // Instructor:  Clayton Corrello
- * // Project:     Assignment #4 - Advanced Scope and Nested Scope (Starter Example)
- * // File Name:   script.js
- * // Author:      Clayton Corrello (Adapted by Chris Grimm)
- * // Date:        09/28/2026
- * //
- * // Description:
- * //   Demonstrates a logger factory pattern utilizing JavaScript closures to retain
- * //   an immutable context prefix across function calls while maintaining scope isolation.
- * //
- * // Input File:  None (DOM User Interaction)
- * // Output File: Preformatted Text Injections to #output
- * //==================================================================================
-**/
+/*
+//==================================================================================
+// Institution: Muskegon Community College
+// Semester:    Fall 2026
+// Course:      CIS-228-F01X JavaScript
+// Instructor:  Clayton Corrello
+// Project:     Assignment #4 - Advanced Scope and Nested Scope
+// File Name:   script.js
+// Author:      Clayton Corrello (Adapted by Chris Grimm)
+// Date:        09/28/2026
+//
+// Description:
+//   Demonstrates a logger factory pattern utilizing JavaScript closures to retain
+//   an immutable context prefix across function calls while maintaining scope isolation.
+//
+// Input File:  None (DOM User Interaction)
+// Output File: Preformatted Text Injections to #output
+//==================================================================================
+*/
 
 /**
  * ========================================================
