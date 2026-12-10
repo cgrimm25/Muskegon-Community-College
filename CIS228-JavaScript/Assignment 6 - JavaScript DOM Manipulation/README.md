@@ -1,81 +1,133 @@
-# Assignment 6 - DOM Manipulation: Interactive Study Task List
+# Assignment 6: Interactive Study Task List
+# JavaScript DOM Manipulation
 
 ## Overview
-This laboratory assignment demonstrates core client-side Document Object Model (DOM) manipulation, dynamic node rendering, and user event handling using vanilla JavaScript. Converted from the baseline student profile demo package, the application implements an interactive Study Task List manager. The application tracks tasks in real time, validates and formats user text input, safely creates and appends list nodes, prevents runtime exceptions during list deletions, selects random motivational messages, and toggles batch and individual task completion states using dynamic CSS class manipulation.
+
+This laboratory assignment demonstrates core client-side Document Object Model (DOM) manipulation, dynamic node creation and removal, defensive input handling, and event delegation using vanilla JavaScript. Built on the provided HTML/CSS scaffold (`Assignment/`) and guided by the Student Profile Card reference demo (`Example/dom-basics-demo/`), the application implements an interactive Study Task List manager in `script.js`. It tracks tasks in real time, validates user input before creating and appending list nodes via `textContent`, safely guards against deleting from an empty list, displays random motivational messages, and toggles both batch and individual task completion states via `classList.toggle()`.
 
 ---
 
-## Instructor Resources & Video Walkthroughs
+## Live Preview
 
-* [DOM Manipulation Example Repository](https://github.com/profcorrello/DOM-Manipulation-Example) – Upstream course repository containing the baseline student profile card demo, interactive control patterns, and assignment starter templates.
-* [CIS 228 JavaScript DOM Manipulation Presentation](https://www.youtube.com/watch?v=CrjF447wRUU) – Instructor walkthrough covering core DOM manipulation concepts, element caching, dynamic event listeners, and assignment implementation steps.
-* [CIS 228 Dom Manipulation](https://www.youtube.com/watch?v=XcG2Il_bhyw) – Instructor video walkthrough covering hands-on DOM manipulation implementation, assignment workflows, and debugging techniques.
+### Initial State (`index.html`)
+![Assignment 6 - Initial State](Images/preview-initial.png)
+
+### Dynamic Task Addition (`index.html`)
+![Assignment 6 - Dynamic Task Addition](Images/preview-output.png)
+
+### Empty-Input Guard & Completed State (`index.html`)
+![Assignment 6 - Guard Clause and Completed State](Images/preview-guard.png)
+
+---
+
+## Project Structure
+
+```text
+Assignment 6 - JavaScript DOM Manipulation/
+├── Assignment/
+│   ├── Assignment.md
+│   ├── index.html
+│   ├── script.js
+│   └── styles.css
+├── Documents/
+│   └── Assignment #6 Instructions.pdf
+├── Example/
+│   ├── dom-basics-demo/
+│   │   ├── index.html
+│   │   ├── script.js
+│   │   └── styles.css
+│   ├── DOM Manipulation Example.md
+│   └── README.md
+├── Images/
+│   ├── preview-guard.png
+│   ├── preview-initial.png
+│   └── preview-output.png
+├── index.html
+├── README.md
+├── script.js
+└── styles.css
+```
 
 ---
 
 ## File Directory
 
-### Primary Application Objects (`/`)
-* **`index.html`**: Semantic HTML structure hosting the study task list, text input controls, action buttons, dynamic counter, and feedback display.
-* **`script.js`**: Core client-side JavaScript executing DOM element caching, event listeners, input validation guards, task creation/removal, random quote generation, and completion toggling.
-* **`styles.css`**: Application stylesheet defining CSS variables, card layout, button interactions, and completion state styling (`.task-item.done`).
-* **`README.md`**: Project documentation covering laboratory deliverables, program architecture, execution stages, and local setup instructions.
+### Web Source Files
+* **`index.html`**: Semantic HTML5 host document providing the study task list, text input row, action buttons (`#btn-add`, `#btn-remove`, `#btn-motivate`, `#btn-done-all`), live task counter (`#task-count`), and feedback banner (`#message`).
+* **`script.js`**: Core client-side JavaScript implementing all six required DOM manipulation steps plus both bonus features (keyboard `Enter` submission and delegated per-task completion toggling).
+* **`styles.css`**: Application stylesheet defining CSS custom properties, card layout, button styling, accessibility focus states, and the `.task-item.done` completed visual state.
 
-### Documentation Materials (`Docs/`)
-* **`Assignment 6 Instructions.pdf`**: Official course assignment instructions, rubric requirements, rules, and grading criteria.
+### Student Starter Package (`Assignment/`)
+* **`Assignment/Assignment.md`**: Guided assignment sheet with step-by-step instructions, grading rubric, self-check list, and troubleshooting table.
+* **`Assignment/index.html`**: Unmodified starter markup scaffold for the Study Task List interface.
+* **`Assignment/script.js`**: Starter JavaScript template containing element references, the `QUOTES` array, inline cheat sheet, and the six `TODO` markers.
+* **`Assignment/styles.css`**: Provided starter stylesheet for the assignment.
 
-### Reference Demonstration & Starter Package (`Example/`)
-* **`DOM Manipulation Example.md`**: Upstream lesson document breaking down DOM concepts, APIs, and annotated code patterns.
-* **`README.md`**: Upstream repository overview describing class demo functionality, starter files, and learning objectives.
+### Reference Demonstration Package (`Example/`)
+* **`Example/dom-basics-demo/index.html`**: Interactive Student Profile Card demonstration page featuring a control panel, courses list, skill badges, activity log, and educational sidebar.
+* **`Example/dom-basics-demo/script.js`**: Reference demonstration script covering element caching, `textContent` vs. `innerHTML`, `dataset`, event delegation, dynamic creation/removal, DOM traversal, and `window.DOMDemo` console helpers.
+* **`Example/dom-basics-demo/styles.css`**: Presentation stylesheet for the Student Profile Card demo, including grid layout, animations, and reduced-motion media queries.
+* **`Example/DOM Manipulation Example.md`**: Upstream lesson document containing annotated source listings and learning objectives for the class demo.
+* **`Example/README.md`**: Upstream repository overview documenting the lesson package, demo helpers, and assignment structure.
 
-#### Student Starter Package (`Example/assignment/`)
-* **`Assignment.md`**: Guided assignment instructions, step-by-step TODO walk-throughs, and troubleshooting tips.
-* **`index.html`**: Starter markup structure defining the task list interface baseline.
-* **`script.js`**: Starter template containing selector mappings, quote array, and the 6 `TODO` markers.
-* **`styles.css`**: Provided layout styles, transitions, and baseline class definitions.
-
-#### Demonstration Package (`Example/dom-basics-demo/`)
-* **`index.html`**: Interactive Student Profile Card demonstration page with controls, courses list, and educational sidebar.
-* **`script.js`**: Demonstration script illustrating element caching, content modification, class toggling, event delegation, and live activity logging.
-* **`styles.css`**: Stylesheet providing card layout, interactive control styles, and animation sequences.
+### Documentation & Visual Assets (`Documents/` & `Images/`)
+* **`Documents/Assignment #6 Instructions.pdf`**: Official course assignment prompt, element map, coding rules, bonus criteria, and grading rubric.
+* **`Images/preview-initial.png`**: Browser screenshot showing `index.html` on initial load with the three starter tasks and `Total Tasks: 3`.
+* **`Images/preview-output.png`**: Browser screenshot showing a dynamically added task (`Finish Lab 3`), updated counter (`Total Tasks: 4`), and confirmation banner (`Added: Finish Lab 3`).
+* **`Images/preview-guard.png`**: Browser screenshot showing all four tasks toggled `.done` (green highlight and strikethrough) alongside the empty-input guard message (`Please type a task first!`).
 
 ---
 
-## Technical Program Flow & Execution Summary
+## Resources & Reference Materials
 
-The application manipulates the browser DOM tree in response to user input and browser events across six sequential stages:
+The following course repository and instructional videos were utilized to review DOM element selection, dynamic node creation, event delegation, and debugging workflows:
 
-| Stage | Trigger / Mechanism | Implementation Details & Behavior |
+**Course Repository & Video Resources:**
+* [DOM Manipulation Example Repository](https://github.com/profcorrello/DOM-Manipulation-Example) – Upstream course repository containing the baseline Student Profile Card demo, interactive control patterns, and assignment starter templates.
+* [CIS 228 JavaScript DOM Manipulation Presentation](https://www.youtube.com/watch?v=CrjF447wRUU) – Instructor walkthrough covering core DOM manipulation concepts, element caching, dynamic event listeners, and assignment implementation steps.
+* [CIS 228 Dom Manipulation](https://www.youtube.com/watch?v=XcG2Il_bhyw) – Instructor video walkthrough covering hands-on DOM manipulation implementation, assignment workflows, and debugging techniques.
+
+---
+
+## Validation Links
+
+* [W3C Markup Validation Service](https://validator.w3.org/)
+* [W3C CSS Validation Service](https://jigsaw.w3.org/css-validator/)
+
+---
+
+## Technical Summary & Requirements Implementation
+
+`script.js` implements all six required DOM manipulation steps and both bonus features without modifying the provided HTML or CSS structure:
+
+| Step / Requirement | Function / Listener | Implementation Details & Behavior |
 | :--- | :--- | :--- |
-| **1. Event Binding** | `setupEventListeners()` | Binds action buttons to named handler functions (`addTask`, `removeLastTask`, `changeMessage`, `markAllDone`) without executing them prematurely. |
-| **2. Count Auditing** | `updateCount()` | Scans active DOM nodes using `querySelectorAll('.task-item').length` and updates `#task-count` dynamically. |
-| **3. Input & Insertion** | `addTask()` | Trims `#task-input` value, guards against empty strings, creates a new `<li>` element with `.className = 'task-item'`, appends it to `#task-list`, and resets the input box. |
-| **4. Deletion & Cleanup** | `removeLastTask()` | Queries current task nodes, guards against an empty list, preserves the target's `.textContent`, calls modern `.remove()`, and logs the removed task name. |
-| **5. Quote Selection** | `changeMessage()` | Generates a bounded random index (`Math.floor(Math.random() * QUOTES.length)`) and updates `#message.textContent`. |
-| **6. Batch Toggling** | `markAllDone()` | Loops through all `.task-item` nodes with `.forEach()` and applies `classList.toggle('done')` to toggle completed styling in both directions. |
-| **Bonus 1 (Keyboard)** | `taskInput keydown` | Listens for `event.key === 'Enter'` on `#task-input` and triggers `addTask()` directly from the keyboard. |
-| **Bonus 2 (Delegation)** | `taskList click` | Uses event delegation on parent `#task-list` to toggle `.done` on individual `.task-item` elements (both starter and newly created items). |
+| **Step 1: Wire Up Buttons** | `setupEventListeners()` | Binds `click` listeners to `#btn-add`, `#btn-remove`, `#btn-motivate`, and `#btn-done-all` using named function references (without parentheses). |
+| **Step 2: Keep Counter Updated** | `updateCount()` | Queries `taskList.querySelectorAll('.task-item').length` and writes `Total Tasks: ${total}` to `#task-count` on startup and after every add/remove action. |
+| **Step 3: Add a Task** | `addTask()` | Trims `#task-input`, guards against empty submissions (`Please type a task first!`), creates an `<li>` with `.className = 'task-item'` and safe `.textContent`, appends it to `#task-list`, clears the input, updates the count, and confirms `Added: ${text}`. |
+| **Step 4: Remove Last Task** | `removeLastTask()` | Selects all `.task-item` nodes, guards against an empty list (`No tasks left to remove!`), captures the final task's `.textContent`, removes the node with `.remove()`, updates the count, and confirms `Removed: ${removedText}`. |
+| **Step 5: Motivate Me!** | `changeMessage()` | Selects a random quote from `QUOTES` using `Math.floor(Math.random() * QUOTES.length)` and writes it to `#message.textContent`. |
+| **Step 6: Toggle All Tasks** | `markAllDone()` | Iterates over every `.task-item` via `.forEach()` and calls `item.classList.toggle('done')` to mark or un-mark all tasks in both directions. |
+| **Bonus 1: Enter Key Submission** | `taskInput` (`keydown`) | Listens for `event.key === 'Enter'` inside `#task-input` and invokes `addTask()` directly from the keyboard. |
+| **Bonus 2: Click Single Task** | `taskList` (`click` delegation) | Delegates clicks on `#task-list`, checking `event.target.classList.contains('task-item')` to toggle `.done` on both starter and dynamically added tasks. |
 
----
-
-## Key JavaScript Concepts Demonstrated
-
-* **Safe Content Injection (`textContent`)**: Prevents Cross-Site Scripting (XSS) vulnerabilities by injecting user input strictly through `.textContent` rather than `innerHTML`.
-* **Defensive Programming (Guard Clauses)**: Enforces validation checks that abort function execution early if user input is empty or if deletions are attempted on an empty list, preventing runtime `TypeErrors`.
-* **Dynamic Node Generation**: Constructs new DOM nodes dynamically using `document.createElement()`, assigns CSS class identifiers, and inserts nodes into the active render tree via `.appendChild()`.
-* **Node Removal**: Locates and deletes existing elements cleanly from the DOM hierarchy using modern `element.remove()`.
-* **Event Delegation Pattern**: Attaches a single click listener to the parent container (`#task-list`) to handle events originating from dynamically created child elements without re-attaching listeners.
-* **CSS Class Toggling**: Dynamically manipulates element classes via `classList.toggle()` to synchronize visual presentation rules (`strikethrough`, green borders) with user interaction state.
+### Key JavaScript Concepts Demonstrated
+* **Safe Content Injection (`textContent`)**: Prevents Cross-Site Scripting (XSS) by inserting all user-supplied text via `.textContent` instead of `.innerHTML`.
+* **Defensive Guard Clauses**: Exits early on blank task submissions and empty-list deletions to preserve list integrity and prevent runtime `TypeError` crashes.
+* **Dynamic Node Lifecycle**: Builds elements programmatically with `document.createElement()`, attaches them via `.appendChild()`, and deletes them cleanly with `.remove()`.
+* **Event Delegation**: Handles clicks for both pre-existing and runtime-created `<li>` elements through a single listener attached to parent `#task-list`.
+* **State-Driven CSS Toggling**: Synchronizes task completion styling (strikethrough and green border) with interactive user actions using `classList.toggle('done')`.
 
 ---
 
 ## Getting Started
 
-1. Clone or download this repository to your local computer.
-2. Open `index.html` in any modern web browser (Google Chrome, Microsoft Edge, Mozilla Firefox).
-3. Press **F12** (or right-click and select **Inspect**) and open the **Console** tab to observe runtime logs and confirm error-free execution.
-4. Test application features:
-   * Type a task into the text box and press **Enter** or click **Add Task**.
-   * Click **Remove Last Task** to delete tasks sequentially and verify the empty-list guard.
-   * Click **Motivate Me!** to cycle through random motivational quotes.
-   * Click **Toggle Done (All)** or click any single task item directly to toggle completion styling.
+1. Clone or download this repository to your local machine.
+2. Open `index.html` in any modern web browser (Chrome, Edge, Firefox, Safari).
+3. Press **F12** (or right-click → **Inspect**) and open the **Console** tab to verify error-free execution.
+4. Test the interactive controls:
+   * Type a task and click **Add Task** or press **Enter** (also test clicking **Add Task** with an empty box to trigger the input guard).
+   * Click **Remove Last Task** repeatedly to verify dynamic count updates and the empty-list guard.
+   * Click **Motivate Me!** to display random motivational quotes.
+   * Click **Toggle Done (All)** or click individual task items directly to toggle `.done` completion styling.
+5. *(Optional)* Open `Example/dom-basics-demo/index.html` to explore the Student Profile Card reference demo, or review `Documents/Assignment #6 Instructions.pdf` for the full rubric.
