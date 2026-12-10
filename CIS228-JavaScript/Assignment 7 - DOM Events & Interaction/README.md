@@ -1,74 +1,120 @@
-# Assignment 7 - Advanced DOM Event Handling Lab
+# Assignment 7: Advanced DOM Event Handling Lab
+# DOM Events & Interaction
 
 ## Overview
-This laboratory assignment demonstrates advanced client-side JavaScript event handling patterns within a "Component Interaction Dashboard". The application moves beyond basic single-element listeners to implement performance-critical and scalable architectures, specifically focusing on Event Delegation, Debouncing, and the Pointer Events API combined with Custom Event dispatching.
+
+This laboratory assignment demonstrates advanced client-side JavaScript event handling patterns within an interactive **Component Interaction Dashboard**. Moving beyond basic individual element listeners, `assignment.js` implements three scalable, performance-focused architectures: a custom `debounce()` utility for rapid search input handling, parent-level **Event Delegation** using `e.target.closest()` for feature cards, and unified **Pointer Events** with pointer capture and bubbling `CustomEvent` dispatching (`swipeMove` and `swipe`) for directional drag gestures.
 
 ---
 
-## Instructor Resources & Video Walkthroughs
+## Live Preview
 
-* [DOM Events and Interactions Example Repository](https://github.com/profcorrello/Lab-Assignments---DOM-Events-and-Interactions) – Upstream course repository containing the baseline event delegation demonstration, event object analysis, and assignment starter templates.
-* [CIS 228 DOM Events and Interactions Presentation](https://www.youtube.com/watch?v=vo45Z6MuKK8) – Course lecture and demonstration presentation covering event propagation, bubbling phases, delegation patterns, and performance optimization techniques.
+### Dashboard & Feature Cards (`index.html`)
+![Assignment 7 - Dashboard and Feature Cards](Images/preview-initial.png)
+
+### Pointer Interaction & Event Log (`index.html`)
+![Assignment 7 - Pointer Interaction and Event Log](Images/preview-output.png)
+
+---
+
+## Project Structure
+
+```text
+Assignment 7 - DOM Events & Interaction/
+├── Assignment/
+│   ├── index.html
+│   ├── starter.js
+│   └── styles.css
+├── Documents/
+│   └── Assignment #7 Instructions.pdf
+├── Example/
+│   ├── index.html
+│   ├── README.md
+│   ├── script.js
+│   └── styles.css
+├── Images/
+│   ├── preview-initial.png
+│   └── preview-output.png
+├── assignment.js
+├── index.html
+├── README.md
+└── styles.css
+```
 
 ---
 
 ## File Directory
 
-### Primary Application Objects (`/`)
-* **`index.html`**: Semantic HTML structure hosting the Component Interaction Dashboard, including a search input, feature grid, and pointer interaction handle.
-* **`assignment.js`**: Core client-side JavaScript executing the debounced search handler, parent-level event delegation for feature cards, pointer event tracking, and custom `swipe` event dispatching.
-* **`styles.css`**: Application stylesheet defining CSS variables, card layouts, interaction handles, and log output styling.
-* **`README.md`**: Project documentation covering laboratory deliverables, program architecture, execution stages, and setup instructions.
+### Web Source Files
+* **`index.html`**: Semantic HTML5 host document rendering the Component Interaction Dashboard, including `#feature-search`, the `#feature-cards` grid with `data-feature` attributes, `#drag-handle`, and the `#log-list` interaction log.
+* **`assignment.js`**: Core client-side JavaScript implementing the debounced search handler, delegated card button click handler, pointer tracking with `setPointerCapture()`, and bubbling custom `swipe` event dispatching.
+* **`styles.css`**: Application stylesheet styling the dashboard card layout, search section, feature grid flexbox cards, dashed drag handle, and interaction log panel.
 
-### Documentation Materials (`Docs/`)
-* **`Assignment 7 Instructions.pdf`**: Official course assignment instructions detailing required conceptual implementations (Delegation, Debouncing, Pointer Events) and step-by-step logic requirements.
+### Student Starter Package (`Assignment/`)
+* **`Assignment/index.html`**: Unmodified baseline assignment markup provided with the lab package.
+* **`Assignment/starter.js`**: Original assignment JavaScript template containing the three structural `TODO` blocks for debouncing, delegation, and pointer/custom events.
+* **`Assignment/styles.css`**: Original baseline stylesheet provided for the dashboard.
 
 ### Reference Demonstration Package (`Example/`)
-* **`index.html`**: Upstream interactive course enrollment dashboard demonstrating parent-level event attachment.
-* **`README.md`**: Upstream lesson document breaking down event propagation, bubbling, and annotated delegation code patterns.
-* **`script.js`**: Demonstration script illustrating the use of `e.target`, `e.currentTarget`, and `e.target.closest()` to identify event origins.
-* **`styles.css`**: Stylesheet providing card layout and visual feedback for the demonstration.
+* **`Example/index.html`**: Upstream interactive course enrollment dashboard demonstrating parent-level event delegation on `#card-container`.
+* **`Example/script.js`**: Demonstration script analyzing `e.target`, `e.currentTarget`, and `e.target.closest('.card')` with detailed DevTools console logging.
+* **`Example/styles.css`**: Presentation stylesheet for the upstream event delegation demonstration.
+* **`Example/README.md`**: Upstream instructor lesson guide covering event propagation phases, bubbling, delegation patterns, and further study challenges.
 
-### Starter Files (`Starter/`)
-* **`index.html`**: Original assignment markup with dual script tags (since corrected).
-* **`starter.js`**: Original provided assignment template containing structural TODO markers for the three core event patterns.
-* **`styles.css`**: Original provided baseline stylesheet.
+### Documentation & Visual Assets (`Documents/` & `Images/`)
+* **`Documents/Assignment #7 Instructions.pdf`**: Official assignment guide outlining required concepts (Event Delegation, Debouncing, Pointer & Custom Events) and step-by-step implementation criteria.
+* **`Images/preview-initial.png`**: Browser screenshot displaying the Component Interaction Dashboard header, debounced search input, and all four Available Features cards.
+* **`Images/preview-output.png`**: Browser screenshot displaying the Pointer/Drag Interaction handle and populated Interaction Log recording debounced searches, directional `swipe` completions (`left`, `right`, `up`), and all four delegated feature selections.
 
 ---
 
-## Technical Program Flow & Execution Summary
+## Resources & Reference Materials
 
-The application implements three distinct event patterns to manipulate the DOM tree efficiently:
+The following course repository and lecture presentation were utilized to review event propagation, delegation, debouncing, and unified pointer interactions:
 
-| Feature | Trigger / Mechanism | Implementation Details & Behavior |
+**Course Repository & Video Resources:**
+* [DOM Events and Interactions Example Repository](https://github.com/profcorrello/Lab-Assignments---DOM-Events-and-Interactions) – Upstream course repository containing the baseline event delegation demonstration, event object analysis, and assignment starter templates.
+* [CIS 228 DOM Events and Interactions Presentation](https://www.youtube.com/watch?v=vo45Z6MuKK8) – Course lecture and demonstration presentation covering event propagation, bubbling phases, delegation patterns, and performance optimization techniques.
+
+---
+
+## Validation Links
+
+* [W3C Markup Validation Service](https://validator.w3.org/)
+* [W3C CSS Validation Service](https://jigsaw.w3.org/css-validator/)
+
+---
+
+## Technical Summary & Requirements Implementation
+
+`assignment.js` implements all three advanced event patterns inside a `DOMContentLoaded` bootstrap block and logs every resolved interaction safely to `#log-list` via `.textContent`:
+
+| Feature / Stage | Trigger / Listener | Implementation Details & Behavior |
 | :--- | :--- | :--- |
-| **1. Debouncing** | `#feature-search input` | Uses a custom `debounce(func, delay)` utility to wrap `searchHandler`. The function resets a timeout on every keystroke, executing the UI update only after the user pauses typing for 300ms. |
-| **2. Event Delegation** | `#feature-cards click` | Attaches a single listener to the parent container to handle dynamic child elements. Validates the click using `e.target.closest('.card-button')`, traverses up to `.feature-card`, and extracts the `dataset.feature` identifier for logging. |
-| **3. Pointer Tracking** | `#drag-handle pointerdown` | Records `startX` and `startY` coordinates and calls `e.target.setPointerCapture()` to track movement outside the element boundaries. |
-| **4. Swipe Movement** | `#drag-handle pointermove` | Dispatches continuous bubbling `CustomEvent('swipeMove')` objects if `isDragging` is true, signaling active movement. |
-| **5. Swipe Resolution** | `#drag-handle pointerup` | Calculates distance traveled on the X and Y axes. Resolves the primary direction (`up`, `down`, `left`, `right`) and dispatches a final bubbling `CustomEvent('swipe')` containing the direction payload. |
-| **6. Custom Event Capture** | `document swipe` | A document-level listener catches the bubbling custom event and appends the final swipe direction as a new `<li>` to `#log-list`. |
+| **1. Debounced Search** | `#feature-search` (`input`) | Wraps `searchHandler` in a custom `debounce(func, delay)` utility (`300ms` delay) that clears and resets a timer on each keystroke so `Searched: ${query}` logs only after typing pauses. |
+| **2. Event Delegation** | `#feature-cards` (`click`) | Attaches a single listener to the parent container, checks `e.target.closest(".card-button")`, traverses to `.feature-card`, extracts `card.dataset.feature`, and logs `Feature selected: ${featureId}`. |
+| **3. Pointer Capture Start** | `#drag-handle` (`pointerdown`) | Prevents default browser drag behavior, stores `startX` and `startY`, sets `isDragging = true`, and invokes `e.target.setPointerCapture(e.pointerId)`. |
+| **4. Active Drag Tracking** | `#drag-handle` (`pointermove`) | Dispatches a bubbling `CustomEvent("swipeMove", { detail: { moving: true }, bubbles: true })` while `isDragging` is active. |
+| **5. Swipe Direction Resolution** | `#drag-handle` (`pointerup`) | Compares horizontal (`diffX`) vs. vertical (`diffY`) displacement to classify the primary gesture (`left`, `right`, `up`, `down`) and dispatches a bubbling `CustomEvent("swipe", { detail: { direction }, bubbles: true })`. |
+| **6. Custom Event Listener** | `document` (`swipe`) | Captures the bubbled `swipe` event at the document level and appends `Swipe finished: ${e.detail.direction}` to `#log-list`. |
 
----
-
-## Key JavaScript Concepts Demonstrated
-
-* **Event Delegation Pattern**: Attaching a single listener to a common parent container instead of individual child elements, improving memory management and handling dynamically loaded content.
-* **Event Object Analysis**: Differentiating between `e.target` (the deepest element physically clicked) and `e.currentTarget` (the parent element holding the listener).
-* **Robust Element Selection**: Using the `e.target.closest(selector)` method to safely traverse up the DOM tree from a click target to locate necessary parent containers.
-* **Performance Debouncing**: Implementing a utility function using `setTimeout` and `clearTimeout` to restrict the execution frequency of handlers bound to rapid events like `input`.
-* **Pointer Events API**: Unifying mouse, touch, and stylus input handling via `pointerdown`, `pointermove`, and `pointerup`.
-* **Pointer Capture**: Utilizing `setPointerCapture()` to ensure an element continues receiving pointer events even when dragged outside its physical boundaries.
-* **Custom Event Dispatching**: Creating new `CustomEvent` objects with specific `detail` payloads and `bubbles: true`, and firing them via `dispatchEvent()` to decouple application modules.
+### Key JavaScript Concepts Demonstrated
+* **Event Delegation**: Handling clicks across multiple feature cards with a single parent container listener for better scalability and memory efficiency.
+* **DOM Ancestry Lookup (`closest()`)**: Reliably matching clicked buttons and locating their enclosing `.feature-card` element to read `data-*` attributes via `dataset`.
+* **Execution Debouncing**: Using closures with `clearTimeout()` and `setTimeout()` to rate-limit high-frequency `input` events.
+* **Unified Pointer Events & Capture**: Handling mouse, touch, and stylus input uniformly through `pointerdown`, `pointermove`, and `pointerup` with `setPointerCapture()`.
+* **Decoupled Custom Events**: Constructing and dispatching bubbling `CustomEvent` payloads (`detail`) via `dispatchEvent()` for document-level consumption.
+* **Safe DOM Injection (`textContent`)**: Appending dynamic log entries with `document.createElement("li")` and `.textContent` to avoid `innerHTML` injection risks.
 
 ---
 
 ## Getting Started
 
-1. Clone or download this repository to your local computer.
-2. Open `/index.html` in any modern web browser.
-3. Open the **Console** (`F12`) to observe runtime event logs.
-4. Test application features:
-   * Type text into the Search Features box and observe the delayed logging.
-   * Click the "Use" buttons on the Available Features cards to trigger the delegated listener.
-   * Click and drag the yellow Pointer/Drag Interaction handle to trigger custom directional swipe events.
+1. Clone or download this repository to your local machine.
+2. Open `index.html` in any modern web browser (Chrome, Edge, Firefox, Safari).
+3. Press **F12** (or right-click → **Inspect**) and open the **Console** tab to observe detailed event logs alongside the on-page Interaction Log.
+4. Test all three interactive sections:
+   * Type into **Search Features** and pause briefly to observe debounced logging.
+   * Click **Use** on any of the four **Available Features** cards to trigger the delegated container listener.
+   * Click and drag the yellow **Pointer/Drag Interaction** handle in any direction and release to trigger a custom `swipe` event.
+5. *(Optional)* Open `Example/index.html` to view the baseline Event Delegation demo, or review `Documents/Assignment #7 Instructions.pdf` for the full assignment guide.

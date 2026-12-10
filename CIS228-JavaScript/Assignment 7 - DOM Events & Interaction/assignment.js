@@ -2,7 +2,7 @@
 //==================================================================================
 // Institution: Muskegon Community College
 // Semester:    Fall 2026
-// Course:      CIS-228 JavaScript
+// Course:      CIS-228-F01X JavaScript
 // Instructor:  Clayton Corrello
 // Project:     Assignment #7 - Advanced DOM Event Handling Lab
 // File Name:   assignment.js
