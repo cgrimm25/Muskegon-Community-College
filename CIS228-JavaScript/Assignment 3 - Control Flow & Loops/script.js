@@ -4,7 +4,7 @@
 // Semester:    Fall 2026
 // Course:      CIS-228-F01X JavaScript
 // Instructor:  Clayton Corrello
-// Project:     Assignment #3 - Control Flow and Looping
+// Project:     Assignment #3 - Dynamic Input for Control Flows and Loops
 // File Name:   script.js
 // Author:      Chris Grimm
 // Date:        09/19/2026
