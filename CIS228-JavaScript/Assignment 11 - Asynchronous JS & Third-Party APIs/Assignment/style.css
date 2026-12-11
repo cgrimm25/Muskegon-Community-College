@@ -1,3 +1,23 @@
+/*
+//==================================================================================
+// Institution: Muskegon Community College
+// Semester:    Fall 2026
+// Course:      CIS-228-F01X JavaScript
+// Instructor:  Clayton Corrello
+// Project:     Assignment #11 - Coffee Recommendation Demo
+// File Name:   style.css
+// Author:      Clayton Corrello
+// Date:        11/30/2026
+//
+// Description:
+//   Starter stylesheet for the Coffee Recommendation Demo defining layout,
+//   button states, result card formatting, status boxes, and spinner animation.
+//
+// Input File:  None
+// Output File: Rendered Browser Stylesheet
+//==================================================================================
+*/
+
 /* Inherited styles from previous demos, adding new state styles */
 
 body {

@@ -4,7 +4,7 @@
 // Semester:    Fall 2026
 // Course:      CIS-228-F01X JavaScript
 // Instructor:  Clayton Corrello
-// Project:     Assignment #11 - Accessing External APIs with Fetch and jQuery
+// Project:     Assignment #11 - Coffee Recommendation Demo
 // File Name:   style.css
 // Author:      Clayton Corrello (Adapted by Chris Grimm)
 // Date:        11/30/2026
@@ -12,6 +12,9 @@
 // Description:
 //   Stylesheet for the Coffee Recommendation Demo defining layout, button states,
 //   result card formatting, status message boxes, and the loading spinner animation.
+//
+// Input File:  None
+// Output File: Rendered Browser Stylesheet
 //==================================================================================
 */
 
@@ -117,7 +120,10 @@ h1 {
 
 .coffee-image {
     max-width: 100%;
+    max-height: 350px;
+    width: auto;
     height: auto;
+    margin: 0 auto;
     display: block;
     border-radius: 6px;
 }

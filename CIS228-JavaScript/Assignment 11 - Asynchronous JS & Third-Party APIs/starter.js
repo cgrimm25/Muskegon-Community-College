@@ -4,7 +4,7 @@
 // Semester:    Fall 2026
 // Course:      CIS-228-F01X JavaScript
 // Instructor:  Clayton Corrello
-// Project:     Assignment #11 - Accessing External APIs with Fetch and jQuery
+// Project:     Assignment #11 - Coffee Recommendation Demo
 // File Name:   starter.js
 // Author:      Chris Grimm
 // Date:        11/30/2026
@@ -12,6 +12,10 @@
 // Description:
 //   Implements asynchronous coffee image fetching using both the native Fetch API
 //   (async/await) and jQuery $.ajax with XMLHttpRequest Blob response handling.
+//
+// Input File:  None (Fetch API and jQuery $.ajax DOM click events)
+// Output File: Object URL Image (#coffeeImage), Status Banner (#statusMessage), 
+// and Result Card (#resultCard)
 //==================================================================================
 */
 

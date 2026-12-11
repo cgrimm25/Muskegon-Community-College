@@ -1,3 +1,24 @@
+/*
+//==================================================================================
+// Institution: Muskegon Community College
+// Semester:    Fall 2026
+// Course:      CIS-228-F01X JavaScript
+// Instructor:  Clayton Corrello
+// Project:     Assignment #11 - Coffee Recommendation Demo
+// File Name:   starter.js
+// Author:      Clayton Corrello
+// Date:        11/30/2026
+//
+// Description:
+//   Starter JavaScript file providing UI helper utilities and event listeners
+//   with TODO placeholders for fetchCoffeeNative() and fetchCoffeeJQuery().
+//
+// Input File:  None (Fetch API and jQuery $.ajax DOM click events)
+// Output File: Object URL Image (#coffeeImage), Status Banner (#statusMessage), 
+// and Result Card (#resultCard)
+//==================================================================================
+*/
+
 // --- Constants ---
 const API_URL = 'https://coffee.alexflipnote.dev/random';
 

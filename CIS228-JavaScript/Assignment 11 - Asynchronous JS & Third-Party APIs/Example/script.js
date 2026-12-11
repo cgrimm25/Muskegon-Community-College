@@ -1,3 +1,24 @@
+/*
+//==================================================================================
+// Institution: Muskegon Community College
+// Semester:    Fall 2026
+// Course:      CIS-228-F01X JavaScript
+// Instructor:  Clayton Corrello
+// Project:     Assignment #11 - Coffee Recommendation Demo
+// File Name:   script.js
+// Author:      Clayton Corrello
+// Date:        11/30/2026
+//
+// Description:
+//   Upstream demonstration script comparing Native Fetch API (async/await) and
+//   jQuery $.ajax with XMLHttpRequest Blob handling for binary image retrieval.
+//
+// Input File:  None (Fetch API and jQuery $.ajax DOM click events)
+// Output File: Object URL Image (#coffeeImage), Result Card (#resultCard), 
+// and Console Logs
+//==================================================================================
+*/
+
 // --- API Endpoint ---
 const API_URL = 'https://coffee.alexflipnote.dev/random';
 
