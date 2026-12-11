@@ -4,15 +4,14 @@
 // Semester:    Fall 2026
 // Course:      CIS-228-F01X JavaScript
 // Instructor:  Clayton Corrello
-// Project:     Assignment #6 - DOM Manipulation: Interactive Study Task List (Starter)
+// Project:     Assignment #6 - Interactive Study Task List
 // File Name:   styles.css
-// Author:      Clayton Corrello (Adapted by Chris Grimm)
+// Author:      Clayton Corrello
 // Date:        10/19/2026
 //
 // Description:
-//   Provided application stylesheet defining CSS variables, modern responsive
-//   card layout, interactive button hover/active transitions, and the completed
-//   task state styling (.task-item.done).
+//   Starter stylesheet defining CSS variables, responsive card layout, button
+//   hover transitions, and completed task styling (.task-item.done).
 //
 // Input File:  None
 // Output File: Rendered Browser Stylesheet

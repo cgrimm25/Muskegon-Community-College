@@ -4,18 +4,18 @@
 // Semester:    Fall 2026
 // Course:      CIS-228-F01X JavaScript
 // Instructor:  Clayton Corrello
-// Project:     Assignment #6 Reference Demo - Student Profile Card
+// Project:     Assignment #6 - Interactive Study Task List
 // File Name:   script.js
-// Author:      Clayton Corrello (Adapted by Chris Grimm)
+// Author:      Clayton Corrello
 // Date:        10/19/2026
 //
 // Description:
-//   Demonstration script illustrating core DOM manipulation techniques: element caching,
-//   textContent vs innerHTML modifications, attribute & class updates, event delegation,
-//   dynamic element creation/removal, scoped DOM traversal, and browser console utilities.
+//   Upstream demonstration script illustrating core DOM manipulation techniques:
+//   element caching, textContent vs innerHTML, attribute and class updates, event
+//   delegation, dynamic element creation/removal, and scoped DOM traversal.
 //
-// Input File:  User input from #new-course-input, button click events, and window DOM events
-// Output File: DOM node mutations, on-screen activity log entries, and formatted console logs
+// Input File:  None (DOM click, keyboard, and mouse events)
+// Output File: Dynamic DOM Updates, Activity Log Entries, and Console Logs
 //==================================================================================
 */
 

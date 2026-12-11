@@ -3,7 +3,7 @@
 
 ## Overview
 
-This laboratory assignment demonstrates core client-side Document Object Model (DOM) manipulation, dynamic node creation and removal, defensive input handling, and event delegation using vanilla JavaScript. Built on the provided HTML/CSS scaffold (`Assignment/`) and guided by the Student Profile Card reference demo (`Example/dom-basics-demo/`), the application implements an interactive Study Task List manager in `script.js`. It tracks tasks in real time, validates user input before creating and appending list nodes via `textContent`, safely guards against deleting from an empty list, displays random motivational messages, and toggles both batch and individual task completion states via `classList.toggle()`.
+This laboratory assignment demonstrates core client-side Document Object Model (DOM) manipulation, dynamic node creation and removal, defensive input handling, and event delegation using vanilla JavaScript. Built on the provided HTML/CSS scaffold (`Assignment/`) and guided by the Student Profile Card reference demo (`Example/`), the application implements an interactive Study Task List manager in `script.js`. It tracks tasks in real time, validates user input before creating and appending list nodes via `textContent`, safely guards against deleting from an empty list, displays random motivational messages, and toggles both batch and individual task completion states via `classList.toggle()`.
 
 ---
 
@@ -32,12 +32,11 @@ Assignment 6 - JavaScript DOM Manipulation/
 ├── Documents/
 │   └── Assignment #6 Instructions.pdf
 ├── Example/
-│   ├── dom-basics-demo/
-│   │   ├── index.html
-│   │   ├── script.js
-│   │   └── styles.css
 │   ├── DOM Manipulation Example.md
-│   └── README.md
+│   ├── index.html
+│   ├── README.md
+│   ├── script.js
+│   └── styles.css
 ├── Images/
 │   ├── preview-guard.png
 │   ├── preview-initial.png
@@ -64,9 +63,9 @@ Assignment 6 - JavaScript DOM Manipulation/
 * **`Assignment/styles.css`**: Provided starter stylesheet for the assignment.
 
 ### Reference Demonstration Package (`Example/`)
-* **`Example/dom-basics-demo/index.html`**: Interactive Student Profile Card demonstration page featuring a control panel, courses list, skill badges, activity log, and educational sidebar.
-* **`Example/dom-basics-demo/script.js`**: Reference demonstration script covering element caching, `textContent` vs. `innerHTML`, `dataset`, event delegation, dynamic creation/removal, DOM traversal, and `window.DOMDemo` console helpers.
-* **`Example/dom-basics-demo/styles.css`**: Presentation stylesheet for the Student Profile Card demo, including grid layout, animations, and reduced-motion media queries.
+* **`Example/index.html`**: Interactive Student Profile Card demonstration page featuring a control panel, courses list, skill badges, activity log, and educational sidebar.
+* **`Example/script.js`**: Reference demonstration script covering element caching, `textContent` vs. `innerHTML`, `dataset`, event delegation, dynamic creation/removal, DOM traversal, and `window.DOMDemo` console helpers.
+* **`Example/styles.css`**: Presentation stylesheet for the Student Profile Card demo, including grid layout, animations, and reduced-motion media queries.
 * **`Example/DOM Manipulation Example.md`**: Upstream lesson document containing annotated source listings and learning objectives for the class demo.
 * **`Example/README.md`**: Upstream repository overview documenting the lesson package, demo helpers, and assignment structure.
 
@@ -130,4 +129,4 @@ The following course repository and instructional videos were utilized to review
    * Click **Remove Last Task** repeatedly to verify dynamic count updates and the empty-list guard.
    * Click **Motivate Me!** to display random motivational quotes.
    * Click **Toggle Done (All)** or click individual task items directly to toggle `.done` completion styling.
-5. *(Optional)* Open `Example/dom-basics-demo/index.html` to explore the Student Profile Card reference demo, or review `Documents/Assignment #6 Instructions.pdf` for the full rubric.
+5. *(Optional)* Open `Example/index.html` to explore the Student Profile Card reference demo, or review `Documents/Assignment #6 Instructions.pdf` for the full rubric.

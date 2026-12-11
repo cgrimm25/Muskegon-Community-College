@@ -4,15 +4,14 @@
 // Semester:    Fall 2026
 // Course:      CIS-228-F01X JavaScript
 // Instructor:  Clayton Corrello
-// Project:     Assignment #6 Reference Demo - Student Profile Card
+// Project:     Assignment #6 - Interactive Study Task List
 // File Name:   styles.css
-// Author:      Clayton Corrello (Adapted by Chris Grimm)
+// Author:      Clayton Corrello
 // Date:        10/19/2026
 //
 // Description:
-//   Stylesheet defining CSS custom properties, responsive CSS grid/flexbox layouts,
-//   button state transitions, badge tag formatting, log entry accent borders,
-//   and keyframe animation sequences (pulse, slideIn, fadeOut).
+//   Upstream presentation stylesheet for the Student Profile Card demo defining
+//   CSS custom properties, grid/flexbox layouts, button states, and animations.
 //
 // Input File:  None
 // Output File: Rendered Browser Stylesheet

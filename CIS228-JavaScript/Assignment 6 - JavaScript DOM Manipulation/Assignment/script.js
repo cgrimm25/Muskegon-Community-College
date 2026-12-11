@@ -4,18 +4,19 @@
 // Semester:    Fall 2026
 // Course:      CIS-228-F01X JavaScript
 // Instructor:  Clayton Corrello
-// Project:     Assignment #6 - DOM Manipulation: Interactive Study Task List (Starter)
+// Project:     Assignment #6 - Interactive Study Task List
 // File Name:   script.js
-// Author:      Clayton Corrello (Adapted by Chris Grimm)
+// Author:      Clayton Corrello
 // Date:        10/19/2026
 //
 // Description:
-//   Student starter template containing DOM element selections, reference quotes,
-//   initialization logic, an inline syntax cheat sheet, and 6 TODO markers
-//   guiding full implementation of dynamic list manipulation.
+//   Starter JavaScript template containing DOM element selections, reference
+//   quotes, initialization logic, an inline syntax cheat sheet, and 6 TODO
+//   markers guiding dynamic list manipulation.
 //
-// Input File:  User keystrokes in #task-input and button click events
-// Output File: DOM mutations (#task-list, #task-count, #message) and Console output
+// Input File:  None (DOM click and keyboard events)
+// Output File: Dynamic DOM Updates (#task-list, #task-count, #message) and 
+// Console Output
 //==================================================================================
 */
 

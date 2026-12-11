@@ -4,7 +4,7 @@
 // Semester:    Fall 2026
 // Course:      CIS-228-F01X JavaScript
 // Instructor:  Clayton Corrello
-// Project:     Assignment #6 - DOM Manipulation: Interactive Study Task List
+// Project:     Assignment #6 - Interactive Study Task List
 // File Name:   script.js
 // Author:      Chris Grimm
 // Date:        10/19/2026
@@ -14,8 +14,9 @@
 //   creation, input validation guards, node insertion/removal, dynamic counter tracking,
 //   random motivational quote display, and classList toggle styling for study tasks.
 //
-// Input File:  User text input from #task-input and button click/keydown events
-// Output File: Dynamic DOM node mutations (#task-list, #task-count, #message) and Console logs
+// Input File:  None (DOM click and keyboard events)
+// Output File: Dynamic DOM Updates (#task-list, #task-count, #message) and Console 
+// Logs
 //==================================================================================
 */
 
