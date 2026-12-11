@@ -1,3 +1,23 @@
+/*
+//==================================================================================
+// Institution: Muskegon Community College
+// Semester:    Fall 2026
+// Course:      CIS-228-F01X JavaScript
+// Instructor:  Clayton Corrello
+// Project:     Assignment #9 - Advanced Form Validation with jQuery
+// File Name:   script.js
+// Author:      Clayton Corrello
+// Date:        11/12/2026
+//
+// Description:
+//   jQuery AJAX demonstration script performing an asynchronous GET request to
+//   JSONPlaceholder and updating DOM status and results elements without reload.
+//
+// Input File:  None (jQuery click event and JSONPlaceholder API GET request)
+// Output File: Dynamic DOM Status Banner (#statusMessage) and Results Card (#resultsArea)
+//==================================================================================
+*/
+
 /**
  * script.js
  * Demonstrates AJAX fetching using jQuery.

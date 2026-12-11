@@ -1,3 +1,23 @@
+/*
+//==================================================================================
+// Institution: Muskegon Community College
+// Semester:    Fall 2026
+// Course:      CIS-228-F01X JavaScript
+// Instructor:  Clayton Corrello
+// Project:     Assignment #9 - Advanced Form Validation with jQuery
+// File Name:   script.js
+// Author:      Clayton Corrello
+// Date:        11/12/2026
+//
+// Description:
+//   Baseline jQuery form validation demonstration script handling submit and
+//   live blur validation for Name, Email, and Password fields.
+//
+// Input File:  None (jQuery DOM form submit and blur events)
+// Output File: Dynamic DOM Error Messages (.error-message), CSS Toggles (.error), and Alert Dialog
+//==================================================================================
+*/
+
 /**
  * CIS 228 Form Validation Demo Script
  * Uses jQuery to handle client-side form validation.

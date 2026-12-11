@@ -1,3 +1,23 @@
+/*
+//==================================================================================
+// Institution: Muskegon Community College
+// Semester:    Fall 2026
+// Course:      CIS-228-F01X JavaScript
+// Instructor:  Clayton Corrello
+// Project:     Assignment #9 - Advanced Form Validation with jQuery
+// File Name:   starter.js
+// Author:      Clayton Corrello
+// Date:        11/12/2026
+//
+// Description:
+//   Starter jQuery form validation script providing the baseline submit handler
+//   and placeholder blur listener for the Student Registration Portal.
+//
+// Input File:  None (jQuery DOM form submit and blur events)
+// Output File: Dynamic DOM Error Messages (.error-message), CSS Toggles (.error), and Alert Dialog
+//==================================================================================
+*/
+
 /**
  * STUDENT STARTING POINT: Form Validation Assignment
  * 

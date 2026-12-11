@@ -2,7 +2,7 @@
 //==================================================================================
 // Institution: Muskegon Community College
 // Semester:    Fall 2026
-// Course:      CIS-228 JavaScript
+// Course:      CIS-228-F01X JavaScript
 // Instructor:  Clayton Corrello
 // Project:     Assignment #9 - Advanced Form Validation with jQuery
 // File Name:   starter.js
@@ -13,6 +13,10 @@
 //   jQuery script implementing client-side form validation. Captures the form
 //   submission, validates the Name, Username, Email, and Password against regex
 //   and length constraints, and provides visual feedback to the DOM.
+//
+// Input File:  None (jQuery DOM form submit and blur events)
+// Output File: Dynamic DOM Error Messages (.error-message), CSS Toggles (.error), 
+// and Alert Dialog
 //==================================================================================
 */
 

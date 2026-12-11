@@ -2,16 +2,19 @@
 //==================================================================================
 // Institution: Muskegon Community College
 // Semester:    Fall 2026
-// Course:      CIS-228 JavaScript
+// Course:      CIS-228-F01X JavaScript
 // Instructor:  Clayton Corrello
 // Project:     Assignment #9 - Advanced Form Validation with jQuery
 // File Name:   style.css
-// Author:      Clayton Corrello (Adapted by Chris Grimm)
+// Author:      Clayton Corrello
 // Date:        11/12/2026
 //
 // Description:
-//   Stylesheet defining the layout of the registration form and the visual 
-//   feedback rules for the .error highlighting classes.
+//   Presentation stylesheet for the jQuery form validation demonstration,
+//   defining form layout and validation error feedback classes.
+//
+// Input File:  None
+// Output File: Rendered Browser Stylesheet
 //==================================================================================
 */
 
@@ -62,7 +65,7 @@ input[type="password"] {
     padding: 10px;
     border: 1px solid #ccc;
     border-radius: 4px;
-    box-sizing: border-box;
+    box-sizing: border-box; /* Ensures padding doesn't increase overall width */
     transition: border-color 0.3s;
 }
 
@@ -75,16 +78,16 @@ input[type="password"]:focus {
 
 /* Styling for validation errors */
 .error-message {
-    color: #dc3545;
+    color: #dc3545; /* Red color for errors */
     font-size: 0.9em;
     margin-top: 5px;
-    height: 1.2em;
+    height: 1.2em; /* Reserves space even when empty */
 }
 
 /* Styling for inputs that have failed validation */
 .error {
     border-color: #dc3545 !important;
-    background-color: #f8d7da;
+    background-color: #f8d7da; /* Light red background */
 }
 
 button {
