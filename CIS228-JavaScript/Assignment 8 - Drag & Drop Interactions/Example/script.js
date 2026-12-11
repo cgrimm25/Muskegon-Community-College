@@ -1,3 +1,23 @@
+/*
+//==================================================================================
+// Institution: Muskegon Community College
+// Semester:    Fall 2026
+// Course:      CIS-228-F01X JavaScript
+// Instructor:  Clayton Corrello
+// Project:     Assignment #8 - Digital Sorting Station
+// File Name:   script.js
+// Author:      Clayton Corrello
+// Date:        11/09/2026
+//
+// Description:
+//   Baseline vanilla JavaScript drag-and-drop demonstration script handling
+//   dragstart, dragend, dragover, dragleave, and drop cloning events.
+//
+// Input File:  None (DOM drag-and-drop events)
+// Output File: Dynamic DOM Node Clones (#drop-zone) and Console Logs
+//==================================================================================
+*/
+
 /**
  * CIS 228: Drag and Drop Demonstration Script
  * Implements drag-and-drop functionality using native browser events.

@@ -1,3 +1,23 @@
+/*
+//==================================================================================
+// Institution: Muskegon Community College
+// Semester:    Fall 2026
+// Course:      CIS-228-F01X JavaScript
+// Instructor:  Clayton Corrello
+// Project:     Assignment #8 - Digital Sorting Station
+// File Name:   style.css
+// Author:      Clayton Corrello
+// Date:        11/09/2026
+//
+// Description:
+//   Starter stylesheet defining the Digital Sorting Station layout, inventory
+//   container, drop zones, and drag-and-drop visual feedback classes.
+//
+// Input File:  None
+// Output File: Rendered Browser Stylesheet
+//==================================================================================
+*/
+
 body {
     font-family: sans-serif;
     padding: 20px;

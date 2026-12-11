@@ -1,3 +1,23 @@
+/*
+//==================================================================================
+// Institution: Muskegon Community College
+// Semester:    Fall 2026
+// Course:      CIS-228-F01X JavaScript
+// Instructor:  Clayton Corrello
+// Project:     Assignment #8 - Digital Sorting Station
+// File Name:   style.css
+// Author:      Clayton Corrello
+// Date:        11/09/2026
+//
+// Description:
+//   Presentation stylesheet for the jQuery drag-and-drop demonstration,
+//   defining inventory/drop-zone panels and drag visual feedback states.
+//
+// Input File:  None
+// Output File: Rendered Browser Stylesheet
+//==================================================================================
+*/
+
 /* General Reset and Body Styling */
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
