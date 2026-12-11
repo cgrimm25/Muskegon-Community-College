@@ -1,3 +1,24 @@
+/*
+//==================================================================================
+// Institution: Muskegon Community College
+// Semester:    Fall 2026
+// Course:      CIS-228-F01X JavaScript
+// Instructor:  Clayton Corrello
+// Project:     Assignment #7 - Component Interaction Dashboard
+// File Name:   starter.js
+// Author:      Clayton Corrello
+// Date:        11/07/2026
+//
+// Description:
+//   Starter JavaScript template containing TODO placeholders for implementing
+//   debounced search input handling, event delegation on feature cards, and
+//   pointer-based custom event dispatching.
+//
+// Input File:  None (DOM input, click, and pointer events)
+// Output File: Console Logs and Interaction Log Entries (#log-list)
+//==================================================================================
+*/
+
 // starter.js
 /**
  * Student Assignment Starter File

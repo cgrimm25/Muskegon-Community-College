@@ -4,18 +4,18 @@
 // Semester:    Fall 2026
 // Course:      CIS-228-F01X JavaScript
 // Instructor:  Clayton Corrello
-// Project:     Assignment #7 - Advanced DOM Event Handling Lab
+// Project:     Assignment #7 - Component Interaction Dashboard
 // File Name:   assignment.js
 // Author:      Chris Grimm
 // Date:        11/07/2026
 //
 // Description:
 //   Core client-side script implementing advanced event handling patterns:
-//   debouncing for search inputs, event delegation for feature cards, and unified 
+//   debouncing for search inputs, event delegation for feature cards, and unified
 //   pointer events coupled with custom event dispatching for swipe interactions.
 //
-// Input File:  User input from #feature-search, pointer events on #drag-handle and clicks
-// Output File: DOM node mutations (#log-list) and Console logs
+// Input File:  None (DOM input, click, and pointer events)
+// Output File: Dynamic DOM Updates (#log-list) and Console Logs
 //==================================================================================
 */
 

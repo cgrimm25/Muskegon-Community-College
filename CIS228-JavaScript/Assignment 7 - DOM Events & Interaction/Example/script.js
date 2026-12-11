@@ -1,3 +1,24 @@
+/*
+//==================================================================================
+// Institution: Muskegon Community College
+// Semester:    Fall 2026
+// Course:      CIS-228-F01X JavaScript
+// Instructor:  Clayton Corrello
+// Project:     Assignment #7 - Component Interaction Dashboard
+// File Name:   script.js
+// Author:      Clayton Corrello
+// Date:        11/07/2026
+//
+// Description:
+//   Upstream demonstration script illustrating parent-level event delegation on
+//   #card-container, analyzing e.target and e.currentTarget, and locating parent
+//   card metadata via closest('.card').
+//
+// Input File:  None (DOM click events on #card-container)
+// Output File: Event Output Panel (#last-action) and Console Logs
+//==================================================================================
+*/
+
 // script.js
 
 /**

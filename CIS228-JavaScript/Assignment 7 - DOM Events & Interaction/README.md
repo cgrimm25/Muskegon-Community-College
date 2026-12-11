@@ -1,4 +1,4 @@
-# Assignment 7: Advanced DOM Event Handling Lab
+# Assignment 7: Component Interaction Dashboard
 # DOM Events & Interaction
 
 ## Overview
