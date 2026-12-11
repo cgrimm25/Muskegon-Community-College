@@ -1,0 +1,49 @@
+/*
+//==================================================================================
+// Institution: Muskegon Community College
+// Semester:    Fall 2026
+// Course:      CIS-228-F01X JavaScript
+// Instructor:  Clayton Corrello
+// Project:     Assignment #10 - Student Portfolio
+// File Name:   style.css
+// Author:      Clayton Corrello
+// Date:        11/24/2026
+//
+// Description:
+//   Presentation stylesheet for the upstream Bootstrap and jQuery demo,
+//   defining page background, header accent, card elevation, and tab borders.
+//
+// Input File:  None
+// Output File: Rendered Browser Stylesheet
+//==================================================================================
+*/
+
+/* Custom CSS for the Demo Project */
+
+body {
+    background-color: #f8f9fa; /* Light background */
+}
+
+header {
+    padding: 20px 0;
+    background-color: #e9ecef; /* Light header background */
+    border-bottom: 3px solid #007bff; /* Highlight the header */
+}
+
+/* Styling for the card grid to give it visual separation */
+.card {
+    transition: transform 0.2s, box-shadow 0.2s;
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Styling for the tab content background to make the interaction clear */
+.tab-pane {
+    border-left: 3px solid #007bff;
+}

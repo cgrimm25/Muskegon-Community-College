@@ -4,7 +4,7 @@
 // Semester:    Fall 2026
 // Course:      CIS-228-F01X JavaScript
 // Instructor:  Clayton Corrello
-// Project:     Assignment #10 - Using jQuery and Bootstrap
+// Project:     Assignment #10 - Student Portfolio
 // File Name:   starter.js
 // Author:      Chris Grimm
 // Date:        11/24/2026
@@ -12,6 +12,10 @@
 // Description:
 //   jQuery script implementing smooth feature card expansion via event
 //   delegation and client-side email validation for the portfolio contact form.
+//
+// Input File:  None (jQuery DOM click and submit events)
+// Output File: Dynamic DOM Visibility Toggles (.hidden-content), 
+// Error Text (#emailError), and Alert Dialog
 //==================================================================================
 */
 

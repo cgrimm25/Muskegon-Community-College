@@ -1,3 +1,23 @@
+/*
+//==================================================================================
+// Institution: Muskegon Community College
+// Semester:    Fall 2026
+// Course:      CIS-228-F01X JavaScript
+// Instructor:  Clayton Corrello
+// Project:     Assignment #10 - Student Portfolio
+// File Name:   script.js
+// Author:      Clayton Corrello
+// Date:        11/24/2026
+//
+// Description:
+//   Upstream jQuery demonstration script binding tab and card click handlers
+//   to log events, trigger alerts, and briefly apply a click highlight class.
+//
+// Input File:  None (jQuery DOM click events)
+// Output File: Console Logs, Alert Dialogs, and Temporary Class Toggles (.card-clicked-effect)
+//==================================================================================
+*/
+
 /**
  * script.js
  * 

@@ -1,3 +1,24 @@
+/*
+//==================================================================================
+// Institution: Muskegon Community College
+// Semester:    Fall 2026
+// Course:      CIS-228-F01X JavaScript
+// Instructor:  Clayton Corrello
+// Project:     Assignment #10 - Student Portfolio
+// File Name:   starter.js
+// Author:      Clayton Corrello
+// Date:        11/24/2026
+//
+// Description:
+//   Starter jQuery script with $(document).ready() ready for feature card
+//   expansion and contact form email validation logic.
+//
+// Input File:  None (jQuery DOM click and submit events)
+// Output File: Dynamic DOM Visibility Toggles (.hidden-content), Error Text (#emailError), 
+// and Alert Dialog
+//==================================================================================
+*/
+
 /**
  * starter.js
  * 
